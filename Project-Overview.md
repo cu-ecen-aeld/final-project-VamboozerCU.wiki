@@ -7,8 +7,10 @@ To solve this problem, a custom bootloader application needs to be designed onto
 
 ![Custom Bootloader Theory of Operation](https://github.com/cu-ecen-aeld/final-project-VamboozerCU/blob/master/SystemDiagrams/RFuC_Bootloader.png?raw=true)
 <br>
+
 # Target Build System
 Yocto (Because I'm a modern professional)
+
 # Hardware Platform
 ### Embedded Linux Platform
 Raspberry Pi 4B (Master)
@@ -26,11 +28,15 @@ https://www.st.com/en/development-tools/stm32cubeprog.html
 
 # Previously Discussed Content
 TODO
+
 # New Content
 TODO
+
 # Shared Material
 TODO
+
 # Team Project Member(s)
 I will be working this project by myself.
+
 # Schedule Page
 TODO
