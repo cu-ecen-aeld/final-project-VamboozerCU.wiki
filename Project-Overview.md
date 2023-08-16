@@ -1,5 +1,6 @@
 # Overview
-The goal of this project is to build an embedded linux based custom bootloader for 
+The goal of this project is to build an embedded Linux based custom bootloader for the STM32L4+ Series microcontroller via the SPI bus by leveraging Yocto and other open source platforms. The motivation behind this project is that I have this embedded system at work where the hardware wasn't designed in a way that will easily allow me to use the embedded Linux master device to load new firmware onto a SPI connected slave MCU in a way that most open source tools and platforms support (via SWD or JTAG). This means that our product's firmware is currently not capable of being updated in the field after it is in the hands of our customers. Although this MCU has a ROM bootloader built into the device that supports the SPI protocol, we routed our PCB design such that I can't use it. To solve this problem, a custom bootloader application needs to be designed onto the MCU and a Linux Module needs to be designed to interface with this bootloader for flashing new updates to the main MCU application. Here is the theory of operation.
+![Custom Bootloader Theory of Operation](url)
 # Target Build System
 Yocto (Because I'm a modern professional)
 # Hardware Platform
