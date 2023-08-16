@@ -15,7 +15,10 @@ Raspberry Pi 4B (Master)
 ### Target Device:
 STM32L4S9AII6 ARM-M4 MCU (Slave)
 # Open Source Projects Used
-TODO
+### OpenBootloader Middleware by ST
+ST doesn't have an IAP bootloader for any STM32L4+ MCU, but they do have open source source code that I can start from. I will need to customize this to the STM32L4S9AII6 hardware platform (not a small task).
+https://github.com/STMicroelectronics/stm32-mw-openbl
+### d
 # Previously Discussed Content
 TODO
 # New Content
