@@ -27,13 +27,13 @@ I'm not sure if this is going to work, but in theory I should be able to install
 https://www.st.com/en/development-tools/stm32cubeprog.html
 
 # Previously Discussed Content
-TODO
+I plan to use my Yocto distribution as an example of how to setup my build and rootfile system. Specifically I plan to use the same layer structure if I can. I will build my linux script/application as a module and either embed it into uboot or call modprobe to run it during the Linux boot process. I will have to bake recipes to access other open source utilities.
 
 # New Content
-TODO
+I will try to use uboot if I can (Haven't learned about it yet to know about its features and constraints). I will also learn about MCU bootloaders. And finally, I plan to dive into device drivers and device trees to be able to work with a GPIO pin and SPI bus peripheral.
 
 # Shared Material
-TODO
+The real-time systems course may come in handy.
 
 # Team Project Member(s)
 I will be working this project by myself.
