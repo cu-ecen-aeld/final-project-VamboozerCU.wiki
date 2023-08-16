@@ -39,4 +39,4 @@ The real-time systems course may come in handy.
 I will be working this project by myself.
 
 # Schedule Page
-TODO
+[Link-To-Project-Schedule](https://github.com/users/Vamboozer/projects/3/views/1?groupedBy%5BcolumnId%5D=53979662)
