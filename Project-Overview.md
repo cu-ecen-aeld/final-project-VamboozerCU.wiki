@@ -4,9 +4,9 @@ The goal of this project is to build an embedded linux based custom bootloader f
 Yocto (Because I'm a modern professional)
 # Hardware Platform
 ### Embedded Linux Platform
-Raspberry Pi 4B
+Raspberry Pi 4B (Master)
 ### Target Device:
-STM32L4S9AII6 ARM-M4 MCU
+STM32L4S9AII6 ARM-M4 MCU (Slave)
 # Open Source Projects Used
 TODO
 # Previously Discussed Content
