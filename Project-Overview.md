@@ -22,10 +22,6 @@ STM32L4S9AII6 ARM-M4 MCU (Slave)
 ST doesn't have an IAP bootloader for any STM32L4+ MCU, but they do have open source source code that I can start from. I will need to customize this to the STM32L4S9AII6 hardware platform (not a small task).
 https://github.com/STMicroelectronics/stm32-mw-openbl
 
-### STM32CubeProgrammer by ST
-I'm not sure if this is going to work, but in theory I should be able to install (via Yocto/Bitbake) this utility onto my Linux platform and then be able to make system call commands from the custom module/script I'm going to write. If this doesn't work I'll have to find or write a custom script (please heaven no).
-https://www.st.com/en/development-tools/stm32cubeprog.html
-
 # Previously Discussed Content
 I plan to use my Yocto distribution as an example of how to setup my build and rootfile system. Specifically I plan to use the same layer structure if I can. I will build my linux script/application as a module and either embed it into uboot or call modprobe to run it during the Linux boot process. I will have to bake recipes to access other open source utilities.
 
