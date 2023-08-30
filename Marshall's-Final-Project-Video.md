@@ -2,7 +2,7 @@
 This page provides an overview of Marshall Folkman's AESD Final Project in video form.
 
 # Video Outline
-Link
+Link: https://youtu.be/nXH0Gt1Z76k
 
 The video demonstrates:
 - Quick (because I only have 5 minutes) demonstration of the bootloader working with the raspberry Pi 4B as the Yocto based host to update an MCU using my own custom IAP bootloader.
